@@ -1,0 +1,560 @@
+// Everything the site offers for download lives in pdf/. List each file here, name: size in KB.
+// olympiad papers: olympiad-year-grade-round-language, for example resp-2024-9-1-kk (add -sol for solutions; 0 = any grade or round)
+// cup: date like "2027-01-24" starts the countdown, form is the link of the Google Form
+window.TAMSHY={
+ "pdf": {
+  "mat-16-problems-kk": 76,
+  "mat-16-problems-ru": 70,
+  "mat-5-author-en": 90,
+  "mat-5-author-kk": 117,
+  "mat-5-author-ru": 108,
+  "mat-qualitative-kk": 97,
+  "mat-qualitative-ru": 90,
+  "resp-2026-10-1-kk": 747,
+  "resp-2026-10-1-ru-sol": 337,
+  "resp-2026-10-1-ru": 743,
+  "resp-2026-10-2-kk-sol": 304,
+  "resp-2026-10-2-kk": 202,
+  "resp-2026-10-2-ru-sol": 346,
+  "resp-2026-10-2-ru": 279,
+  "resp-2026-11-1-kk": 927,
+  "resp-2026-11-1-ru-sol": 542,
+  "resp-2026-11-1-ru": 920,
+  "resp-2026-11-2-kk-sol": 323,
+  "resp-2026-11-2-kk": 889,
+  "resp-2026-11-2-ru-sol": 509,
+  "resp-2026-11-2-ru": 803,
+  "resp-2026-9-1-kk": 315,
+  "resp-2026-9-1-ru-sol": 185,
+  "resp-2026-9-1-ru": 314,
+  "resp-2026-9-2-kk-sol": 160,
+  "resp-2026-9-2-ru": 261
+ },
+ "mat": [
+  {
+   "t": "probs",
+   "c": "75",
+   "n": [
+    "Химия Казахстана: 5 авторских задач",
+    "Қазақстан химиясы: 5 авторлық есеп",
+    "The chemistry of Kazakhstan: 5 original problems"
+   ],
+   "d": [
+    "Сложные задачи с историей. Решения с баллами в конце.",
+    "Оқиғасы бар күрделі есептер. Соңында шешімі мен балы берілген.",
+    "Hard problems with a story. Marked solutions at the end."
+   ],
+   "f": [
+    [
+     "kk",
+     "mat-5-author-kk"
+    ],
+    [
+     "ru",
+     "mat-5-author-ru"
+    ],
+    [
+     "en",
+     "mat-5-author-en"
+    ]
+   ]
+  },
+  {
+   "t": "probs",
+   "c": "16",
+   "n": [
+    "Олимпиадная химия: 16 задач",
+    "Олимпиадалық химия: 16 есеп",
+    "Olympiad chemistry: 16 problems"
+   ],
+   "d": [
+    "Все задачи сайта с решениями и баллами.",
+    "Сайттағы барлық есеп, шешімі мен балы бірге.",
+    "Every problem on the site with marked solutions."
+   ],
+   "f": [
+    [
+     "kk",
+     "mat-16-problems-kk"
+    ],
+    [
+     "ru",
+     "mat-16-problems-ru"
+    ]
+   ]
+  },
+  {
+   "t": "notes",
+   "c": "Ag⁺ Cl⁻",
+   "n": [
+    "Качественные реакции",
+    "Сапалық реакциялар",
+    "Qualitative tests"
+   ],
+   "d": [
+    "Шпаргалка на одну страницу: ионы, осадки, цвет пламени.",
+    "Бір беттік шпаргалка: иондар, тұнбалар, жалын түсі.",
+    "A one-page cheat sheet: ions, precipitates, flame colours."
+   ],
+   "f": [
+    [
+     "kk",
+     "mat-qualitative-kk"
+    ],
+    [
+     "ru",
+     "mat-qualitative-ru"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "x:y",
+   "n": [
+    "Свитанько, Кисин, Чуранов. Стандартные алгоритмы решения нестандартных химических задач",
+    "Свитанько, Кисин, Чуранов. Стандартные алгоритмы решения нестандартных химических задач",
+    "Свитанько, Кисин, Чуранов. Стандартные алгоритмы решения нестандартных химических задач"
+   ],
+   "d": [
+    "Готовит к олимпиадам: 253 страницы приёмов и задач",
+    "Олимпиадаға дайындайды: 253 бет әдіс пен есеп",
+    "Olympiad training: 253 pages of methods and problems"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Скачать PDF",
+      "PDF жүктеу",
+      "Download PDF"
+     ],
+     "https://www.chem.msu.ru/rus/school/svitanko-2012/fulltext.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "1.1",
+   "n": [
+    "Сорокин, Загорский, Свитанько. Задачи химических олимпиад",
+    "Сорокин, Загорский, Свитанько. Задачи химических олимпиад",
+    "Сорокин, Загорский, Свитанько. Задачи химических олимпиад"
+   ],
+   "d": [
+    "Расчётные задачи по темам, от простых к сложным",
+    "Тақырып бойынша есептер, жеңілден қиынға",
+    "Calculation problems by topic, from easy to hard"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Читать онлайн",
+      "Онлайн оқу",
+      "Read online"
+     ],
+     "https://www.chem.msu.ru/rus/school/sorokin/welcome.html",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "ΔG",
+   "n": [
+    "Ерёмин, Каргов, Кузьменко. Задачи по физической химии",
+    "Ерёмин, Каргов, Кузьменко. Задачи по физической химии",
+    "Ерёмин, Каргов, Кузьменко. Задачи по физической химии"
+   ],
+   "d": [
+    "Термодинамика, кинетика, электрохимия: теория и задачи",
+    "Термодинамика, кинетика, электрохимия: теория мен есептер",
+    "Thermodynamics, kinetics, electrochemistry: theory and problems"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Термодинамика",
+      "Термодинамика",
+      "Thermodynamics"
+     ],
+     "https://www.chem.msu.ru/rus/teaching/eremin1/welcome.html",
+     1
+    ],
+    [
+     [
+      "Кинетика и электрохимия",
+      "Кинетика және электрохимия",
+      "Kinetics and electrochemistry"
+     ],
+     "https://www.chem.msu.ru/rus/teaching/eremin/welcome.html",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "E°",
+   "n": [
+    "Рощина, Жирякова. Задачи и вопросы по физической химии",
+    "Рощина, Жирякова. Задачи и вопросы по физической химии",
+    "Рощина, Жирякова. Задачи и вопросы по физической химии"
+   ],
+   "d": [
+    "Термодинамика и электрохимия, пособие МГУ",
+    "Термодинамика мен электрохимия, ММУ құралы",
+    "Thermodynamics and electrochemistry, Moscow State University"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Скачать PDF",
+      "PDF жүктеу",
+      "Download PDF"
+     ],
+     "https://www.chem.msu.ru/rus/teaching/roschina/phys/all.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "ΔS",
+   "n": [
+    "Леванов, Исайкина. Введение в химическую термодинамику",
+    "Леванов, Исайкина. Введение в химическую термодинамику",
+    "Леванов, Исайкина. Введение в химическую термодинамику"
+   ],
+   "d": [
+    "Учебник 2024 года, филиал МГУ в Баку",
+    "2024 жылғы оқулық, ММУ-дың Бакудегі филиалы",
+    "A 2024 textbook from Moscow State University in Baku"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Скачать PDF",
+      "PDF жүктеу",
+      "Download PDF"
+     ],
+     "https://www.chem.msu.ru/rus/teaching/Vvedenie.v.khimicheskuyu.termodinamiku-Levanov.A.V..Isajkina.O.Ya-2024.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "k",
+   "n": [
+    "Сборник задач по химической кинетике (МГУ)",
+    "Сборник задач по химической кинетике (МГУ)",
+    "Сборник задач по химической кинетике (МГУ)"
+   ],
+   "d": [
+    "Скорость реакций, порядок, энергия активации",
+    "Реакция жылдамдығы, реті, активтену энергиясы",
+    "Rates, reaction order, activation energy"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Скачать PDF",
+      "PDF жүктеу",
+      "Download PDF"
+     ],
+     "https://www.chem.msu.ru/rus/teaching/semiochin/kinetika1/all.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "Ag⁺",
+   "n": [
+    "Качественный химический анализ (МГУ)",
+    "Качественный химический анализ (МГУ)",
+    "Качественный химический анализ (МГУ)"
+   ],
+   "d": [
+    "Ионы, осадки и реакции, аналитика",
+    "Иондар, тұнбалар мен реакциялар, аналитика",
+    "Ions, precipitates and reactions"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Скачать PDF",
+      "PDF жүктеу",
+      "Download PDF"
+     ],
+     "https://www.chem.msu.ru/rus/elibrary/analyt/all.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "Fe",
+   "n": [
+    "Емельянов. Основы классификации и номенклатуры неорганических соединений",
+    "Емельянов. Основы классификации и номенклатуры неорганических соединений",
+    "Емельянов. Основы классификации и номенклатуры неорганических соединений"
+   ],
+   "d": [
+    "Как называть вещества и типы реакций, пособие НГУ",
+    "Заттарды атау және реакция түрлері, НМУ құралы",
+    "Naming compounds and reaction types, Novosibirsk State University"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Скачать PDF",
+      "PDF жүктеу",
+      "Download PDF"
+     ],
+     "https://fen.nsu.ru/koltsovo/chem/class_neorg.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "C=C",
+   "n": [
+    "McMurry. Organic Chemistry, 10th edition",
+    "McMurry. Organic Chemistry, 10th edition",
+    "McMurry. Organic Chemistry, 10th edition"
+   ],
+   "d": [
+    "Тот самый МакМурри: автор сделал новое издание бесплатным. На английском",
+    "МакМурри оқулығы: автор жаңа басылымын тегін ашты. Ағылшын тілінде",
+    "The famous McMurry: the author made the new edition free"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Открыть книгу",
+      "Кітапты ашу",
+      "Open the book"
+     ],
+     "https://openstax.org/details/books/organic-chemistry",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "free",
+   "c": "H2O",
+   "n": [
+    "OpenStax. Chemistry 2e",
+    "OpenStax. Chemistry 2e",
+    "OpenStax. Chemistry 2e"
+   ],
+   "d": [
+    "Общая химия с нуля до вуза, на английском",
+    "Жалпы химия, нөлден ЖОО-ға дейін, ағылшын тілінде",
+    "General chemistry from scratch to university level"
+   ],
+   "f": [],
+   "u": [
+    [
+     [
+      "Открыть книгу",
+      "Кітапты ашу",
+      "Open the book"
+     ],
+     "https://openstax.org/details/books/chemistry-2e",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "book",
+   "c": "2400",
+   "n": [
+    "Кузьменко, Ерёмин. 2400 задач по химии",
+    "Кузьменко, Ерёмин. 2400 задач по химии",
+    "Кузьменко, Ерёмин. 2400 задач по химии"
+   ],
+   "d": [
+    "Задачи от простых до вступительных",
+    "Қарапайымнан қабылдау емтиханы деңгейіне дейінгі есептер",
+    "Problems from basic to entrance-exam level"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "H2O",
+   "n": [
+    "Литвинова, Мельникова. Химия в задачах",
+    "Литвинова, Мельникова. Химия в задачах",
+    "Литвинова, Мельникова. Химия в задачах"
+   ],
+   "d": [
+    "Задачи от простых до вступительных",
+    "Қарапайымнан қабылдау емтиханы деңгейіне дейінгі есептер",
+    "Problems from basic to entrance-exam level"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "Fe",
+   "n": [
+    "Коренев. Задачи и вопросы по общей и неорганической химии",
+    "Коренев. Задачи и вопросы по общей и неорганической химии",
+    "Коренев. Задачи и вопросы по общей и неорганической химии"
+   ],
+   "d": [
+    "Вопросы и задачи по общей и неорганической химии",
+    "Жалпы және бейорганикалық химия сұрақтары мен есептері",
+    "Questions in general and inorganic chemistry"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "Cr",
+   "n": [
+    "Третьяков. Неорганическая химия, тома 1–3",
+    "Третьяков. Неорганическая химия, тома 1–3",
+    "Третьяков. Неорганическая химия, тома 1–3"
+   ],
+   "d": [
+    "Неорганика: свойства элементов и их соединений",
+    "Бейорганика: элементтер мен қосылыстардың қасиеттері",
+    "Inorganic chemistry: the elements and their compounds"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "Ln",
+   "n": [
+    "Хаускрофт. Неорганическая химия",
+    "Хаускрофт. Неорганическая химия",
+    "Хаускрофт. Неорганическая химия"
+   ],
+   "d": [
+    "Учебник неорганики Хаускрофт на русском",
+    "Хаускрофт бейорганика оқулығы, орыс тілінде",
+    "Housecroft’s inorganic textbook in Russian"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "?",
+   "n": [
+    "Хаускрофт. Задачник",
+    "Хаускрофт. Задачник",
+    "Хаускрофт. Задачник"
+   ],
+   "d": [
+    "Задачи к учебнику Хаускрофт",
+    "Хаускрофт оқулығының есептері",
+    "Problems for Housecroft’s textbook"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "Ln",
+   "n": [
+    "Housecroft, Sharpe. Inorganic Chemistry",
+    "Housecroft, Sharpe. Inorganic Chemistry",
+    "Housecroft, Sharpe. Inorganic Chemistry"
+   ],
+   "d": [
+    "Большой учебник неорганики, на английском",
+    "Бейорганиканың үлкен оқулығы, ағылшын тілінде",
+    "A complete inorganic textbook"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "pH",
+   "n": [
+    "Васильев. Аналитическая химия: вопросы и задачи",
+    "Васильев. Аналитическая химия: вопросы и задачи",
+    "Васильев. Аналитическая химия: вопросы и задачи"
+   ],
+   "d": [
+    "Аналитика: равновесия, титрование, физические методы",
+    "Аналитика: тепе-теңдік, титрлеу, физикалық әдістер",
+    "Analytical chemistry: equilibria, titration, physical methods"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "ΔG",
+   "n": [
+    "Ерёмин. Основы физической химии",
+    "Ерёмин. Основы физической химии",
+    "Ерёмин. Основы физической химии"
+   ],
+   "d": [
+    "Физхимия для уровня республики и IChO",
+    "Республика мен IChO деңгейіне арналған физхимия",
+    "Physical chemistry for the national level and IChO"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "C–H",
+   "n": [
+    "Klein. Organic Chemistry",
+    "Klein. Organic Chemistry",
+    "Klein. Organic Chemistry"
+   ],
+   "d": [
+    "Органика с механизмами, на английском",
+    "Механизмдері бар органика, ағылшын тілінде",
+    "Organic chemistry with mechanisms"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "✓",
+   "n": [
+    "Klein. Student Solution Manual and Study Guide",
+    "Klein. Student Solution Manual and Study Guide",
+    "Klein. Student Solution Manual and Study Guide"
+   ],
+   "d": [
+    "Решения к учебнику Кляйна, на английском",
+    "Кляйн оқулығының шешімдері, ағылшын тілінде",
+    "Solutions to Klein’s textbook"
+   ],
+   "f": []
+  },
+  {
+   "t": "book",
+   "c": "E°",
+   "n": [
+    "Zoski. Handbook of Electrochemistry",
+    "Zoski. Handbook of Electrochemistry",
+    "Zoski. Handbook of Electrochemistry"
+   ],
+   "d": [
+    "Справочник по электрохимии, на английском, уровень вуза",
+    "Электрохимия анықтамалығы, ағылшын тілінде, ЖОО деңгейі",
+    "University-level electrochemistry reference"
+   ],
+   "f": []
+  }
+ ],
+ "mentors": [],
+ "cup": {
+  "date": null,
+  "form": null
+ },
+ "tg": "Islam_Keldibaev"
+};
