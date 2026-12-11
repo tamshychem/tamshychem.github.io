@@ -32,6 +32,355 @@ window.TAMSHY={
  },
  "mat": [
   {
+   "c": "92",
+   "n": [
+    "Химия. Полный курс",
+    "Химия. Толық курс",
+    "Chemistry: the full course"
+   ],
+   "d": [
+    "Птичка Химичка. С самого нуля, для 7–8 класса. На русском.",
+    "Птичка Химичка. Мүлдем нөлден, 7–8 сыныпқа. Орыс тілінде.",
+    "Ptichka Khimichka. From zero, for grades 7–8. In Russian."
+   ],
+   "u": [
+    [
+     [
+      "Смотреть",
+      "Көру",
+      "Watch"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwTMSEhTOMh48-wQzRCYumwW",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "71",
+   "n": [
+    "Общая химия: понятия, законы, формулы",
+    "Жалпы химия: ұғымдар, заңдар, формулалар",
+    "General chemistry: ideas, laws, formulas"
+   ],
+   "d": [
+    "Птичка Химичка. Основа для 7–9 класса. На русском.",
+    "Птичка Химичка. 7–9 сыныпқа негіз. Орыс тілінде.",
+    "Ptichka Khimichka. The basics for grades 7–9. In Russian."
+   ],
+   "u": [
+    [
+     [
+      "Смотреть",
+      "Көру",
+      "Watch"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwQwwqFHdcv19wnvdgkcYFoh",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "12",
+   "n": [
+    "Атом и химическая связь",
+    "Атом және химиялық байланыс",
+    "Atoms and chemical bonding"
+   ],
+   "d": [
+    "Птичка Химичка: строение атома, типы связей, гибридизация. 8–9 класс. На русском.",
+    "Птичка Химичка: атом құрылысы, байланыс түрлері, гибридтену. 8–9 сынып. Орыс тілінде.",
+    "Ptichka Khimichka: atomic structure, bond types, hybridisation. Grades 8–9. In Russian."
+   ],
+   "u": [
+    [
+     [
+      "Строение атома",
+      "Атом құрылысы",
+      "Atomic structure"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwT6xoKkuvjLDbieplpxfFpD",
+     1
+    ],
+    [
+     [
+      "Типы связей",
+      "Байланыс түрлері",
+      "Bond types"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwQX68wJIBEhSFI39nhuyDiX",
+     1
+    ],
+    [
+     [
+      "Гибридизация",
+      "Гибридтену",
+      "Hybridisation"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwR9U-VIi6SAAOOHxCC_f5PE",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "26",
+   "n": [
+    "Неорганическая химия",
+    "Бейорганикалық химия",
+    "Inorganic chemistry"
+   ],
+   "d": [
+    "Птичка Химичка: классы веществ и свойства элементов. 8–9 класс. На русском.",
+    "Птичка Химичка: заттар кластары мен элементтер қасиеттері. 8–9 сынып. Орыс тілінде.",
+    "Ptichka Khimichka: classes of compounds and the elements. Grades 8–9. In Russian."
+   ],
+   "u": [
+    [
+     [
+      "Классы веществ",
+      "Заттар кластары",
+      "Classes of compounds"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwSC87pzE68meNPP1nkSSExF",
+     1
+    ],
+    [
+     [
+      "Неорганика",
+      "Бейорганика",
+      "Inorganic"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwQ-gmURy_RqZpsTDYcipJoj",
+     1
+    ],
+    [
+     [
+      "Марафон задач",
+      "Есептер марафоны",
+      "Problem marathon"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwTrFcDOsQzPEMVFw1lRYvcx",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "115",
+   "n": [
+    "Органическая химия с нуля",
+    "Органикалық химия нөлден",
+    "Organic chemistry from zero"
+   ],
+   "d": [
+    "Птичка Химичка. Все классы органики по порядку. 9–10 класс. На русском.",
+    "Птичка Химичка. Органиканың барлық класы ретімен. 9–10 сынып. Орыс тілінде.",
+    "Ptichka Khimichka. Every class of organic compounds in order. Grades 9–10. In Russian."
+   ],
+   "u": [
+    [
+     [
+      "Смотреть",
+      "Көру",
+      "Watch"
+     ],
+     "https://www.youtube.com/playlist?list=PLai4qoTZtgwQ5bBr6Uus_dbxEDesD3f18",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "9",
+   "n": [
+    "Начальные шаги в олимпиадной химии",
+    "Олимпиадалық химиядағы бастапқы қадамдар",
+    "First steps in olympiad chemistry"
+   ],
+   "d": [
+    "Азим Аманжолов. Для тех, кто только начинает олимпиады: 7–8 класс. Есть на казахском и русском.",
+    "Азим Аманжолов. Олимпиаданы енді бастағандарға: 7–8 сынып. Қазақша және орысша бар.",
+    "Azim Amanzholov. For olympiad beginners, grades 7–8. In Kazakh and Russian."
+   ],
+   "u": [
+    [
+     [
+      "На казахском",
+      "Қазақша",
+      "In Kazakh"
+     ],
+     "https://www.youtube.com/playlist?list=PL1HdUBpbr1KpVEp2eaNmfOiaCEq81iqsW",
+     1
+    ],
+    [
+     [
+      "На русском",
+      "Орысша",
+      "In Russian"
+     ],
+     "https://www.youtube.com/playlist?list=PL1HdUBpbr1KplhkXgUnQlz0Jdma7ukp84",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "27",
+   "n": [
+    "Уроки по химии для олимпиады",
+    "Химиядан олимпиада сабақтары",
+    "Olympiad chemistry lessons"
+   ],
+   "d": [
+    "Азим Аманжолов. Полный курс к районной и областной олимпиаде. На казахском и русском.",
+    "Азим Аманжолов. Аудандық және облыстық олимпиадаға толық курс. Қазақша және орысша.",
+    "Azim Amanzholov. A full course for the district and regional rounds. In Kazakh and Russian."
+   ],
+   "u": [
+    [
+     [
+      "На казахском",
+      "Қазақша",
+      "In Kazakh"
+     ],
+     "https://www.youtube.com/playlist?list=PL1HdUBpbr1KpkS5_1CjEJNXNLjem1SWtA",
+     1
+    ],
+    [
+     [
+      "На русском",
+      "Орысша",
+      "In Russian"
+     ],
+     "https://www.youtube.com/playlist?list=PL1HdUBpbr1KpQJ-xZeJy3a2zYbX2GKo5-",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "13",
+   "n": [
+    "Химия Zerde-Lider",
+    "Химия Zerde-Lider",
+    "Chemistry Zerde-Lider"
+   ],
+   "d": [
+    "Азим Аманжолов. Разбор задач олимпиадного уровня.",
+    "Азим Аманжолов. Олимпиадалық деңгейдегі есептерді талдау.",
+    "Azim Amanzholov. Olympiad-level problems worked through."
+   ],
+   "u": [
+    [
+     [
+      "Смотреть",
+      "Көру",
+      "Watch"
+     ],
+     "https://www.youtube.com/playlist?list=PL1HdUBpbr1KoRGO7bCYNsAQwPVnMjIn8d",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "19",
+   "n": [
+    "Физическая химия: уроки",
+    "Физикалық химия сабақтары",
+    "Physical chemistry lessons"
+   ],
+   "d": [
+    "ALLCHEMKZ, Жамбулат агай. Гесс, Борн–Габер, Гиббс, ЭДС, Латимер, коллигативные свойства, кинетика, атом. На казахском. Уроки на канале по порядку.",
+    "ALLCHEMKZ, Жамбулат ағай. Гесс, Борн–Габер, Гиббс, ЭҚК, Латимер, коллигативті қасиеттер, кинетика, атом. Қазақша. Сабақтар арнада ретімен.",
+    "ALLCHEMKZ, Zhambulat agai. Hess, Born–Haber, Gibbs, EMF, Latimer, colligative properties, kinetics, the atom. In Kazakh. Lessons are on the channel in order."
+   ],
+   "u": [
+    [
+     [
+      "Канал",
+      "Арна",
+      "Channel"
+     ],
+     "https://www.youtube.com/@allchemkz7701/videos",
+     1
+    ],
+    [
+     [
+      "Задачи из Ерёмина",
+      "Еремин есептері",
+      "Problems from Eremin"
+     ],
+     "https://www.youtube.com/playlist?list=PL_6SfnBIUx02-RhK38mKcU83Z_zxMxgPJ",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "15",
+   "n": [
+    "Математика для физхимии",
+    "Физхимияға керек математика",
+    "Maths for physical chemistry"
+   ],
+   "d": [
+    "ALLCHEMKZ, Жамбулат агай. Пределы, производные, интегралы: всё, что нужно для термодинамики и кинетики.",
+    "ALLCHEMKZ, Жамбулат ағай. Шектер, туындылар, интегралдар: термодинамика мен кинетикаға керектің бәрі.",
+    "ALLCHEMKZ, Zhambulat agai. Limits, derivatives and integrals for thermodynamics and kinetics."
+   ],
+   "u": [
+    [
+     [
+      "Смотреть",
+      "Көру",
+      "Watch"
+     ],
+     "https://www.youtube.com/playlist?list=PL_6SfnBIUx02PxwwFKjzI2j-9c18ehXxf",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "13",
+   "n": [
+    "Аналитическая химия (Скуг, Уэст)",
+    "Аналитикалық химия (Скуг, Уэст)",
+    "Analytical chemistry (Skoog, West)"
+   ],
+   "d": [
+    "ALLCHEMKZ, Жамбулат агай. Главы учебника Скуга по порядку. На казахском.",
+    "ALLCHEMKZ, Жамбулат ағай. Скуг оқулығының тараулары ретімен. Қазақша.",
+    "ALLCHEMKZ, Zhambulat agai. Skoog’s textbook chapter by chapter. In Kazakh."
+   ],
+   "u": [
+    [
+     [
+      "Смотреть",
+      "Көру",
+      "Watch"
+     ],
+     "https://www.youtube.com/playlist?list=PL_6SfnBIUx03TkplKfbKmGqBEoqPn8Epo",
+     1
+    ]
+   ],
+   "t": "video",
+   "f": []
+  },
+  {
    "t": "probs",
    "c": "75",
    "n": [
