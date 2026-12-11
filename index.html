@@ -603,7 +603,7 @@ home:()=>`${TN[0]?`<a class="hnews" href="#news"><span class="nd">${dt(TN[0].d)}
 <a class="mod" href="#lab"><h3>${t('lab')}</h3><p>${t('mLab')}</p><div class="art" style="color:var(--blue)">${['#f2902c','#74bdf2','#5f9a7d','#d6e8fa','#e9b04a','#7d78ac'].map(c=>`<span style="width:26px;display:block">${tubeS(c)}</span>`).join('')}</div></a>
 <a class="mod" href="#problems"><h3>${t('problems')}</h3><p>${t('mProb')}</p><div class="art">${BG.map(x=>`<span class="chip">${L(x.t)}</span>`).join('')}</div></a>
 <a class="mod" href="#table"><h3>${t('tabT')}</h3><p>${t('mTab')}</p><div class="art"><span class="el">Cu</span><span class="el">S</span><span class="el">O</span></div></a>
-<a class="mod" href="#cards"><h3>${t('cards')}</h3><p>${t('mCards')}</p><div class="art">${[2,3,5,7].map(i=>`<span class="sw" style="background:${C[i][1]}"></span>`).join('')}</div></a>
+<a class="mod" href="#cards"><h3>${t('cards')}</h3><p>${t('mCards')}</p><div class="art">${[2,3,5,7].map(i=>`<span class="sw" style="background:${CDK.i[i].c}"></span>`).join('')}</div></a>
 <a class="mod" href="#game"><h3>${t('game')}</h3><p>${t('mGame')}</p><div class="art"><span class="el">?</span><span class="chip">${f('H2S')}</span><span class="chip">${f('NO2')}</span></div></a>
 <a class="mod w" href="#materials"><h3>${t('materials')}</h3><p>${t('mMat')}</p><div class="art">${Object.keys(MT).map(k=>`<span class="chip">${L(MT[k])}</span>`).join('')}</div></a><a class="mod w" href="#mentors"><h3>${t('mentors')}</h3><p>${t('mMent')}</p><div class="art">${Object.values(MS).map(x=>`<span class="chip">${L(x)}</span>`).join('')}</div></a></div>
 <h2 style="margin-top:56px">${t('way')}</h2><ol class="path">${[1,2,3,4,5,6].map(i=>`<li>${t('p'+i)}<small>${t('s'+i)}</small></li>`).join('')}</ol>`,
