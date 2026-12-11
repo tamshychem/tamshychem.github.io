@@ -551,7 +551,33 @@ window.TAMSHY={
    "f": []
   }
  ],
- "mentors": [],
+ "mentors": [
+  {
+   "name": [
+    "Акылжан",
+    "Ақылжан",
+    "Akylzhan"
+   ],
+   "edu": [
+    "Студент",
+    "Студент",
+    "University student"
+   ],
+   "sec": [
+    "ph",
+    "in",
+    "or",
+    "an"
+   ],
+   "lv": 4,
+   "about": [
+    "Серебро республиканской олимпиады 2024 (Павлодар), бронза республики 2023 (Шымкент), золото КБО Senior. Готовит по всем разделам.",
+    "Республикалық олимпиаданың күміс жүлдегері 2024 (Павлодар), 2023 жылы қола (Шымкент), КБО Senior алтын медалі. Барлық бөлім бойынша дайындайды.",
+    "Silver at the national olympiad 2024 (Pavlodar), bronze in 2023 (Shymkent), gold at KBO Senior. Coaches every section."
+   ],
+   "con": "@lookatlie"
+  }
+ ],
  "cup": {
   "date": null,
   "form": null
