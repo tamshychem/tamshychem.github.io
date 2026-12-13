@@ -20,5 +20,9 @@ t:['Республика 2026: итоги','Республика 2026: қоры�
 x:['Опубликован итоговый протокол республиканской олимпиады в Алматы. Лучшие: Ансар Жақсылықов в 11 классе, Нұрсейт Сейітқазиев в 10 и Ислам Куанышпеков в 9.','Алматыда өткен республикалық олимпиаданың қорытынды хаттамасы жарияланды. Үздіктер: 11-сыныпта Ансар Жақсылықов, 10-сыныпта Нұрсейт Сейітқазиев, 9-сыныпта Ислам Куанышпеков.','The final results of the national olympiad in Almaty are out. The winners are Ansar Zhaksylykov in grade 11, Nurseit Seytkaziev in grade 10 and Islam Kuanyshpekov in grade 9.']}];
 // what is ahead
 window.TCAL=[
-[['Январь 2027','Қаңтар 2027','January 2027'],['Областной этап. Точный день смотри на daryn.kz.','Облыстық кезең. Нақты күнін daryn.kz сайтынан қара.','Regional round. Check daryn.kz for the exact day.']],
-[['19–28 июля 2027','2027 жылғы 19–28 шілде','19–28 July 2027'],['59-я IChO, Тайбэй. Тема: Go Green!','59-шы IChO, Тайбэй. Тақырыбы: Go Green!','The 59th IChO, Taipei. Theme: Go Green!']]];
+{d:'2027-01-03',a:1,w:['≈ 3 января 2027','≈ 2027 жылғы 3 қаңтар','≈ 3 January 2027'],n:['Областная олимпиада','Облыстық олимпиада','Regional olympiad'],p:['Дата примерная, точный день смотри на daryn.kz','Күні шамамен, нақтысын daryn.kz сайтынан қара','Approximate date, check daryn.kz for the exact day']},
+{d:'2027-03-28',a:1,w:['≈ 28 марта 2027','≈ 2027 жылғы 28 наурыз','≈ 28 March 2027'],n:['Республиканская олимпиада','Республикалық олимпиада','National olympiad'],p:['Дата примерная, точный день смотри на daryn.kz','Күні шамамен, нақтысын daryn.kz сайтынан қара','Approximate date, check daryn.kz for the exact day']},
+{d:null,w:['Конец апреля – начало мая 2027','2027 жылғы сәуірдің соңы – мамырдың басы','Late April – early May 2027'],n:['Менделеевская олимпиада','Менделеев олимпиадасы','Mendeleev Olympiad'],p:['Даты ещё не объявили','Күндері әлі жарияланған жоқ','Dates not announced yet']},
+{d:'2027-07-19',e:'2027-07-28',w:['19–28 июля 2027','2027 жылғы 19–28 шілде','19–28 July 2027'],n:['IChO 2027, Тайбэй','IChO 2027, Тайбэй','IChO 2027, Taipei'],p:['Тема: Go Green!','Тақырыбы: Go Green!','Theme: Go Green!']}];
+// d: start date for the countdown (null = not announced), e: last day, a: 1 when the date is approximate
+

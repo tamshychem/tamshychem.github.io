@@ -32,6 +32,22 @@ window.TAMSHY={
  },
  "mat": [
   {
+   "c": "6",
+   "n": ["Подготовка к практическим турам","Практикалық турларға дайындық","Preparing for practical rounds"],
+   "d": ["Химия | Alles. Как готовиться к практическому туру олимпиады. На русском.","Химия | Alles. Олимпиаданың практикалық турына қалай дайындалу керек. Орыс тілінде.","Химия | Alles. How to prepare for the practical round. In Russian."],
+   "u": [[["Смотреть","Көру","Watch"],"https://www.youtube.com/playlist?list=PLzPbsViyCTrNzItMnHkzeymVSxoUDow5C",1]],
+   "t": "video",
+   "f": []
+  },
+  {
+   "c": "",
+   "n": ["ChemAimak","ChemAimak","ChemAimak"],
+   "d": ["Telegram-канал на казахском: интересные и глубокие темы из разных разделов химии, редкие факты, которых нет в учебниках.","Қазақ тіліндегі Telegram арна: химияның әр саласынан қызық әрі терең тақырыптар, оқулықта жоқ сирек деректер.","A Telegram channel in Kazakh: deep, interesting topics from all areas of chemistry and rare facts you will not find in textbooks."],
+   "u": [[["Открыть в Telegram","Telegram-да ашу","Open in Telegram"],"https://t.me/ChemAimak",1]],
+   "t": "chan",
+   "f": []
+  },
+  {
    "c": "92",
    "n": [
     "Химия. Полный курс",
