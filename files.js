@@ -941,8 +941,20 @@ window.TAMSHY={
     "Silver at the national olympiad 2024 (Pavlodar), bronze in 2023 (Shymkent), gold at KBO Senior. Coaches every section."
    ],
    "con": "@lookatlie"
-  }
- ],
+   },
+   {
+    "name": ["Жандос","Жандос","Zhandos"],
+    "edu": ["Студент","Студент","University student"],
+    "sec": ["ph","an"],
+    "lv": 3,
+    "about": [
+     "Серебро республиканской олимпиады 2026 (Алматы), бронза республики 2025 (Актау), серебро КБО Senior, участник Avicenna International Biology Olympiad.",
+     "Республикалық олимпиаданың күміс жүлдегері 2026 (Алматы), 2025 жылы қола (Ақтау), КБО Senior күміс медалі, Avicenna International Biology Olympiad қатысушысы.",
+     "Silver at the national olympiad 2026 (Almaty), bronze in 2025 (Aktau), silver at KBO Senior, participant of the Avicenna International Biology Olympiad."
+    ],
+    "con": "@sociaphoob"
+   }
+  ],
  "cup": {
   "date": null,
   "form": null
