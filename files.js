@@ -953,6 +953,18 @@ window.TAMSHY={
      "Silver at the national olympiad 2026 (Almaty), bronze in 2025 (Aktau), silver at KBO Senior, participant of the Avicenna International Biology Olympiad."
     ],
     "con": "@sociaphoob"
+   },
+   {
+    "name": ["Абдижан","Әбдіжан","Abdizhan"],
+    "edu": ["Студент","Студент","University student"],
+    "sec": ["ph","in","an"],
+    "lv": 4,
+    "about": [
+     "Бронза Международной Менделеевской олимпиады 2026, золото республиканской олимпиады 2026 и 2025, золото Международной олимпиады Аль-Бируни 2026, золото КБО Senior 2025 и 2024.",
+     "Халықаралық Менделеев олимпиадасының қола жүлдегері 2026, республикалық олимпиаданың алтын жүлдегері 2026 және 2025, Халықаралық Әл-Бируни олимпиадасының алтын жүлдегері 2026, КБО Senior алтын медалі 2025 және 2024.",
+     "Bronze at the International Mendeleev Olympiad 2026, gold at the national olympiad 2026 and 2025, gold at the International Al-Biruni Olympiad 2026, gold at KBO Senior 2025 and 2024."
+    ],
+    "con": "@Abdizhan_Ibraimov"
    }
   ],
  "cup": {
