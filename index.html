@@ -496,7 +496,7 @@ const byG=(slug,ys,ex={},all=[9,10,11])=>ys.map(y=>[y,(ex[y]||all).map(g=>[gr(g)
 const byY=(slug,ys)=>ys.map(y=>{const m=/^(\d{4})-(\w+)$/.exec(y);return[m?m[1]+'.'+{Jan:'01',Mar:'03',May:'05',Jun:'06',Oct:'10',Nov:'11',Dec:'12'}[m[2]]:y,[[OPEN,BC+'s/'+slug+'/'+y]]]});
 const SB=['Beyond Olympiads',BC];
 const AR=[
-{id:'rayon',g:'kz',lv:2,n:['Районная олимпиада','Аудандық олимпиада','District olympiad'],src:SB,y:byG('region',['2024','2023','2022','2021','2020','2019','2018','2015'],{2019:[8,9,10,11],2018:[8,9,10,11],2015:[8,9,10,11]})},
+{id:'rayon',g:'kz',lv:2,n:['Районная олимпиада','Аудандық олимпиада','District olympiad'],src:SB,src2:['daryn.kz','https://daryn.kz/respa-kz/'],y:byG('region',['2024','2023','2022','2021','2020','2019','2018','2015'],{2019:[8,9,10,11],2018:[8,9,10,11],2015:[8,9,10,11]})},
 {id:'oblast',g:'kz',lv:3,n:['Областная олимпиада','Облыстық олимпиада','Regional olympiad'],src:SB,y:byG('oblast',span(2024,1998),{2008:[9,10],1998:[9,10]})},
 {id:'resp',g:'kz',lv:4,n:['Республиканская олимпиада','Республикалық олимпиада','National olympiad'],src:SB,y:[...byG('national',span(2024,1997),{2020:[11],2012:[9],2011:[9],2010:[9,10],2008:[11],1997:[10,11]})]},
 {id:'kbosr',g:'kz',src:['allchem.kz','https://sites.google.com/view/allchem-kz/kbo-exams'],n:['КБО Senior','КБО Senior','KBO Senior'],y:[]},
