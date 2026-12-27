@@ -924,9 +924,9 @@ window.TAMSHY={
     "Akylzhan"
    ],
    "edu": [
-    "Студент",
-    "Студент",
-    "University student"
+    "Студент NU",
+    "NU студенті",
+    "NU student"
    ],
    "sec": [
     "ph",
@@ -944,19 +944,19 @@ window.TAMSHY={
    },
    {
     "name": ["Жандос","Жандос","Zhandos"],
-    "edu": ["Студент","Студент","University student"],
+    "edu": ["Школьник, 11 класс, Aqtau BIL","Оқушы, 11-сынып, Ақтау BIL","Grade 11 student, Aqtau BIL"],
     "sec": ["ph","an"],
     "lv": 3,
     "about": [
-     "Серебро республиканской олимпиады 2026 (Алматы), бронза республики 2025 (Актау), серебро КБО Senior, участник Avicenna International Biology Olympiad.",
-     "Республикалық олимпиаданың күміс жүлдегері 2026 (Алматы), 2025 жылы қола (Ақтау), КБО Senior күміс медалі, Avicenna International Biology Olympiad қатысушысы.",
-     "Silver at the national olympiad 2026 (Almaty), bronze in 2025 (Aktau), silver at KBO Senior, participant of the Avicenna International Biology Olympiad."
+     "Серебро республиканской олимпиады 2026 (Алматы), бронза республики 2025 (Актау), серебро КБО Senior, призёр заключительного этапа Всесибирской олимпиады, участник Avicenna International Biology Olympiad.",
+     "Республикалық олимпиаданың күміс жүлдегері 2026 (Алматы), 2025 жылы қола (Ақтау), КБО Senior күміс медалі, Бүкілсібірлік олимпиаданың қорытынды кезеңінің жүлдегері, Avicenna International Biology Olympiad қатысушысы.",
+     "Silver at the national olympiad 2026 (Almaty), bronze in 2025 (Aktau), silver at KBO Senior, prize winner at the final round of the All-Siberian Olympiad, participant of the Avicenna International Biology Olympiad."
     ],
     "con": "@sociaphoob"
    },
    {
     "name": ["Абдижан","Әбдіжан","Abdizhan"],
-    "edu": ["Студент","Студент","University student"],
+    "edu": ["Школьник, 11 класс, Nurorda","Оқушы, 11-сынып, Нұрорда","Grade 11 student, Nurorda"],
     "sec": ["ph","in","an"],
     "lv": 4,
     "about": [
